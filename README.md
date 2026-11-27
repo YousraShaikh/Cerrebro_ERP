@@ -1,7 +1,7 @@
 📄 Cerrebro Tutorials ERP: Project Description
 Project Title: Cerrebro Tutorials - Next-Generation Institute Management ERP
 
-Developed By:  Mr. Sahil Thonge
+Developed By:  Yousra Shaikh
 
 Overview: Cerrebro Tutorials ERP is a comprehensive, full-stack School and Institute Management System built on the MERN stack. Designed to handle the complex daily operations of educational institutes, it seamlessly connects Admins, Teachers, and Students through a real-time, glassmorphic UI. Moving beyond basic data entry, this ERP features "Selective Academic Year Scoping" for decade-long data integrity, a real-time communication engine, and a dedicated AI Tutor built directly into the student dashboard.
 
